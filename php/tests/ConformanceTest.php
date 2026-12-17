@@ -50,7 +50,7 @@ use ParticleAcademy\Conformance\Conformance;
  * against 0.35.0 BEFORE the pin moved, unchanged: expr/evaluate 48 (+1
  * documented skip, 0904), expr/references 12. expr/limits: 27 passed.
  */
-const PINNED_SUITE_VERSION = '0.62.0';
+const PINNED_SUITE_VERSION = '0.64.0';
 
 it('runs against the pinned fixture set, and says which', function (): void {
     echo "\nfancy-conformance installed: ".Conformance::version().', pinned: '.PINNED_SUITE_VERSION."\n";

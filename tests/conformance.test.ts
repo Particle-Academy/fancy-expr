@@ -48,7 +48,7 @@ import { evaluate, ExprSyntaxError } from "../src/index";
  * php/tests/ConformanceTest.php, and python/tests/test_conformance.py together
  * with its CI checkout ref -- the tests on every side fail until all agree.
  */
-const PINNED_SUITE_VERSION = "0.62.0";
+const PINNED_SUITE_VERSION = "0.64.0";
 
 describe("the pinned fixture set", () => {
   it("is the one installed, printed and asserted", () => {
