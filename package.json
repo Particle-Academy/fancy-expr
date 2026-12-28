@@ -1,6 +1,6 @@
 {
   "name": "@particle-academy/fancy-expr",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Sandboxed expression evaluator — one grammar, three runtimes. Paths, literals, logic, comparisons, ternaries, object/array literals. No eval, no host reach, no calls.",
   "license": "MIT",
   "type": "module",
@@ -38,7 +38,7 @@
     "lint": "tsc --noEmit"
   },
   "devDependencies": {
-    "@particle-academy/fancy-conformance": "^0.72.0",
+    "@particle-academy/fancy-conformance": "^0.73.0",
     "tsup": "^8.5.0",
     "typescript": "^5.9.2",
     "vitest": "^4.1.12"

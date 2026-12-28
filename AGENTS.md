@@ -10,7 +10,7 @@ is, is in [README.md](./README.md). Notes for working ON this repo's code are in
 |---|---|
 | TypeScript | `npm i @particle-academy/fancy-expr` (Node `>=22`) |
 | PHP | `composer require particle-academy/fancy-expr` (PHP `^8.4`) |
-| Python | `pip install fancy-expr` (not on PyPI yet) |
+| Python | `pip install fancy-expr` |
 
 No runtime dependencies in any of the three.
 

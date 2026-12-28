@@ -21,7 +21,7 @@ Three implementations, one table:
 |---|---|
 | TypeScript | `npm i @particle-academy/fancy-expr` |
 | PHP | `composer require particle-academy/fancy-expr` |
-| Python | `pip install fancy-expr` (not on PyPI yet) |
+| Python | `pip install fancy-expr` |
 
 <!-- fancy-agents-note:start -->
 > **For agents.** This package is listed on the Fancy MCP catalog server at

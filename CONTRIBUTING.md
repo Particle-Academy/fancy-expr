@@ -155,9 +155,5 @@ host decide what exists.
 **All three implementations are written and green** against both
 `expr/evaluate` and `expr/references`.
 
-Published on npm (`@particle-academy/fancy-expr`, 0.2.0) and Packagist
-(`particle-academy/fancy-expr`); **PyPI (`fancy-expr`) is not published yet**
-(checked 2026-11-16: PyPI returns 404 for the name). The Python first publish
-bootstraps differently from the other two. Read the envelope's
-`.ai/knowledge/publishing.md` and run `.claude/skills/ship-it/preflight.py`
-before attempting one; do not improvise the sequence.
+Published on npm (`@particle-academy/fancy-expr`), Packagist
+(`particle-academy/fancy-expr`) and, from 0.2.1, PyPI (`fancy-expr`).

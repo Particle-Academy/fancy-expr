@@ -9,16 +9,18 @@ says what a consumer has to DO, not merely what moved.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-28
+
+No runtime change in any language. This is the first release meant for PyPI, as
+`fancy-expr`: earlier versions reached npm and Packagist only.
+
 ### Security
 
 - Patch the Vite development dependency tree for GHSA-p4f5-76q4-ffq7; dev-server only; the published package is unchanged.
 
 ### Changed
 
-- Tests: the fancy-conformance pin moved from 0.71.0 to 0.72.0 (dev-only). No runtime change; nothing to do.
-- Tests: the fancy-conformance pin moved from 0.70.0 to 0.71.0 (dev-only). No runtime change; nothing to do.
-- Tests: the fancy-conformance pin moved from 0.64.0 to 0.70.0 (dev-only). No runtime change; nothing to do.
-- The fancy-conformance pin moved from 0.62.0 to 0.64.0 (dev-only, no runtime change).
+- Tests: the fancy-conformance pin moved to 0.73.0 (dev-only). No runtime change; nothing to do.
 - **CI: the lab-certificate gate verifies against the lab's rotated key list.**
   The lab's first signing key is retired: certificates it already issued still
   verify, and nothing new it signs ever can. Consumers do nothing.
